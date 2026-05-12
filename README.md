@@ -22,7 +22,6 @@ A proposta principal foi entender como fatores operacionais, principalmente log√
 * Pandas
 * MySQL
 * SQL
-* Power BI *(em desenvolvimento)*
 
 ---
 
