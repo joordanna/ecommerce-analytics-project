@@ -16,7 +16,7 @@ A proposta principal foi entender como fatores operacionais, principalmente log√
 
 ---
 
-# Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 * Python
 * Pandas
